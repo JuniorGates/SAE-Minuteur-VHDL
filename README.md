@@ -95,7 +95,7 @@ Le projet comprend également une carte électronique dédiée regroupant les di
 - Boutons poussoirs Start/Stop et +15 secondes.
 - Buzzer.
 - Composants électroniques associés.
-
+![Carte électronique du minuteur](carte-minuteur.jpg)
 La carte électronique est interconnectée à la carte Basys3 à travers les connecteurs d'extension JB et JC.
 
 ## 📷 Photos du projet
