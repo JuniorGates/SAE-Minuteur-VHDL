@@ -77,15 +77,22 @@ Afin d'assurer une utilisation fiable des commandes, le programme intègre :
 SAE-Minuteur-VHDL/
 │
 ├── README.md
-├── essai3.vhd
-└── contraintes.xdc
+├── carte-minuteur.jpg
+├── minuteur.vhd
+├── contraintes.xdc
+└── simulation.jpeg
 ```
 
 ### Description des fichiers
 
-- **essai3.vhd :** contient le programme principal du minuteur, la machine à états, la gestion du temps, les commandes et l'affichage des LED.
+- **minuteur.vhd :** contient le programme principal du minuteur, la machine à états, la gestion du temps, les commandes et l'affichage des LED.
 - **contraintes.xdc :** définit l'affectation des broches du FPGA aux entrées et sorties du système.
 - **README.md :** présente le projet et décrit son fonctionnement.
+
+## 💻Simulation
+
+![Simulation du minuteur](simulation.jpeg)
+
 
 ## 🔌 Réalisation matérielle
 
@@ -95,12 +102,12 @@ Le projet comprend également une carte électronique dédiée regroupant les di
 - Boutons poussoirs Start/Stop et +15 secondes.
 - Buzzer.
 - Composants électroniques associés.
-![Carte électronique du minuteur](carte-minuteur.jpg)
+
 La carte électronique est interconnectée à la carte Basys3 à travers les connecteurs d'extension JB et JC.
 
 ## 📷 Photos du projet
 
-La photographie de la carte électronique et les captures de simulation pourront être ajoutées dans cette section.
+![Carte électronique du minuteur](carte-minuteur.jpg)
 
 ## 🎯 Objectifs pédagogiques
 
